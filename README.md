@@ -54,7 +54,7 @@ If you’re gearing up for coding interviews leveraging Java, this course nails 
 - Includes practical tips specific to interviews.
 - High ROI for those facing FAANG or top-tier tech interviews.
 
-**My story:** Tackling this course during my own system design prep was eye-opening — the examples were immediately applicable.
+**My story:** Tackling this course during my own coding interview prep was eye-opening — the examples were immediately applicable.
 
 ---
 
